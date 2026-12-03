@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use or refer to Silver, please cite it as below."
+title: "Silver: A Behavioural Conformance Specification for Autonomy-Preserving Proactive AI"
+version: "0.8"
+date-released: 2026-12-03
+authors:
+  - family-names: Kolosova
+    given-names: Stepanka
+repository-code: "https://github.com/stepankakolosova/silver"
+license: CC-BY-4.0
+keywords:
+  - proactive AI
+  - human autonomy
+  - conversational agents
+  - interruption
+  - specification
+abstract: >-
+  An open behavioural specification for when a proactive AI may speak first,
+  with its rationale, a Python reference SDK (unasked, MIT licensed) and a
+  pilot study report. Prediction is not permission.
