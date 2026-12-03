@@ -13,7 +13,7 @@ and may speak only after an explicit yes.
 | [`spec/`](spec/silver-specification.md) | The Silver Specification v0.8: eight rules, 73 requirements. Normative. |
 | [`rationale/`](rationale/silver-rationale.md) | The reasoning, evidence and open questions behind each rule. Informative. |
 | [`sdk/`](sdk/README.md) | `unasked` 1.0.0, a Python reference implementation of the specification, with its conformance tests. |
-| [`studies/`](studies/study2-pilot-report.md) | Report of a moderated pilot study with three participants. |
+| [`studies/`](studies/) | [Study 1](studies/study1-workshop-report.md): an exploratory workshop with 16 participants. [Study 2](studies/study2-pilot-report.md): a moderated in-depth pilot with three participants. |
 
 The worn one-button prototype (bone conduction, a single button) has been built and is being tested. It is the author's own design and is not part of this open release.
 
