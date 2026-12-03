@@ -100,7 +100,7 @@ The converse holds too, and the protocol has to make room for it: a person may d
 
 The same distinction appears independently in a recent agenda paper on what its authors call positive alignment. [Laukkonen et al. (2026)](https://arxiv.org/abs/2605.10310v3) define the goal as AI that supports human flourishing "in a pluralistic, polycentric, context-sensitive, and user-authored way" (pp. 3 and 4), and they draw the dividing line in terms close to Rule 0: "This marks the difference between consented guidance and technocratic imposition. In the former, users authorize a system to help bring their immediate actions into line with their higher-order goals. In the latter, such goals are defined or enforced on their behalf" (p. 4). The paper is a position paper and a preprint, not evidence. It is cited to show that the authorization framing is shared by authors from Oxford, Google DeepMind, OpenAI and Anthropic, not as support for any specific clause.
 
-*Bibliographic note: Laukkonen, R., Krier, S., Bakalar, C., Chandaria, S., Kringelbach, M., Elwood, A., Ford, D., Rosas, F., Bohacek, M., Franklin, M., Tomašev, N., Chan, S., Rieser, V., Patel, R., Levin, M., and Rao, A. (2026), "Positive Alignment: Artificial Intelligence for Human Flourishing," arXiv:2605.10310v3 [*[*cs.AI*](https://arxiv.org/list/cs.AI/recent)*], first submitted 11 May 2026, version 3 of 19 June 2026. Preprint, not peer reviewed. Page numbers are those of the v3 PDF.*
+*Bibliographic note: Laukkonen, R., Krier, S., Bakalar, C., Chandaria, S., Kringelbach, M., Elwood, A., Ford, D., Rosas, F., Bohacek, M., Franklin, M., Tomašev, N., Chan, S., Rieser, V., Patel, R., Levin, M., and Rao, A. (2026), "Positive Alignment: Artificial Intelligence for Human Flourishing," arXiv:2605.10310v3 [cs.AI], first submitted 11 May 2026, version 3 of 19 June 2026. Preprint, not peer reviewed. Page numbers are those of the v3 PDF.*
 
 ### Why proactive systems raise the question differently
 
@@ -213,7 +213,7 @@ I draw the opposite conclusion. Rules fail when the person cannot foresee what e
 
 ### Further support
 
-[Foundations of Proactive Agents (Oh et al., 2026)](https://arxiv.org/abs/2609.37267) reports a 30-participant study in which trust declined sharply after intervention misalignment, despite correct outcomes. This supports treating preference compliance as distinct from task success, although the paper does not define misalignment narrowly as the disregard of explicitly stated rules.
+[Foundations of Proactive Agents (Oh et al., 2026a)](https://arxiv.org/abs/2609.37267) reports a 30-participant study in which trust declined sharply after intervention misalignment, despite correct outcomes. This supports treating preference compliance as distinct from task success, although the paper does not define misalignment narrowly as the disregard of explicitly stated rules.
 
 Silver's own evidence remains preliminary. Its sample was small, self-selected, and did not experimentally compare user-authored rules with machine-generated alternatives. Rule 0 is therefore a normative design commitment informed by empirical findings, not a demonstrated claim that user-authored rules always produce better outcomes.
 
@@ -281,7 +281,7 @@ That distinction is why Silver separates obtaining the floor (Rule 5) from accou
 
 A previously identified opportunity does not justify speaking at a later moment. Rule 1 is the conversational expression of that constraint.
 
-[Jarvis (Oh et al., 2026)](https://arxiv.org/abs/2610.07506), from the same laboratory as LlamaPIE, builds a proactive speech agent for multi-party conversation and reports a live study with 23 participants. Two things are relevant. It develops interaction techniques for taking the floor in live speech, which supports negotiated rather than automatic entry. And it stays silent 97% of the time when the group resolves an issue itself, which is evidence for scarcity (Rule 4) more than for Rule 1. Note that the published abstract describes these as interaction techniques generally; the paper's body states that participants, asked to choose, preferred an agent that raises its hand before speaking to one that speaks directly, and that 21 of 23 preferred having the cited source shown. The exact preference split is given only in Figure 6(d), so only the direction is reported here.
+[Jarvis (Oh et al., 2026b)](https://arxiv.org/abs/2610.07506), from the same laboratory as LlamaPIE, builds a proactive speech agent for multi-party conversation and reports a live study with 23 participants. Two things are relevant. It develops interaction techniques for taking the floor in live speech, which supports negotiated rather than automatic entry. And it stays silent 97% of the time when the group resolves an issue itself, which is evidence for scarcity (Rule 4) more than for Rule 1. Note that the published abstract describes these as interaction techniques generally; the paper's body states that participants, asked to choose, preferred an agent that raises its hand before speaking to one that speaks directly, and that 21 of 23 preferred having the cited source shown. The exact preference split is given only in Figure 6(d), so only the direction is reported here.
 
 Silver's own study in Brno found that unsolicited interventions disrupted conversational flow and that participants requested a mechanism for granting the agent the floor. **Rule 1's specific requirement was not tested.** No evidence in these materials shows that an explicit opening improves autonomy, trust, or acceptance compared with a shorter one.
 
@@ -345,7 +345,7 @@ Interruption is also not always unwanted, and the evidence cuts against an absol
 
 These results caution against equating autonomy with the elimination of notifications. Rule 2 does not require permanent silence. It requires that engagement remains voluntary.
 
-[Jarvis (Oh et al., 2026)](https://arxiv.org/abs/2610.07506) is the closest precedent for negotiated conversational entry and reports a live study with 23 participants. The published abstract describes interaction techniques for taking the floor in live speech; the paper's body confirms that participants preferred an agent that raises its hand before speaking to one that speaks directly, and section 3.3.2 confirms that an unacknowledged hand raise is discarded after 60 seconds. In any case the study does not establish whether unanswered requests should expire, whether repetition creates pressure, or what expiry interval is appropriate.
+[Jarvis (Oh et al., 2026b)](https://arxiv.org/abs/2610.07506) is the closest precedent for negotiated conversational entry and reports a live study with 23 participants. The published abstract describes interaction techniques for taking the floor in live speech; the paper's body confirms that participants preferred an agent that raises its hand before speaking to one that speaks directly, and section 3.3.2 confirms that an unacknowledged hand raise is discarded after 60 seconds. In any case the study does not establish whether unanswered requests should expire, whether repetition creates pressure, or what expiry interval is appropriate.
 
 **Rule 2's mechanism has been tried only in a small pilot.** Study 1 examined how people judged interventions they received, not what happens when a summons is ignored. In the Study 2 pilot (three participants) no summons was repeated and nobody was penalised for not answering, yet two of the three expected to lose something by not answering. The system layer held; the psychological layer did not follow from it automatically. See the [Study 2 pilot report](../studies/study2-pilot-report.md).
 
@@ -401,7 +401,7 @@ This matters for how Rule 3 is written. The familiar claim that every interrupti
 
 **Iqbal and Bailey (2006), and the breakpoint literature more broadly.** Interruption cost varies with where in a task it lands. An interruption at a subtask boundary is cheaper than one mid-operation. This supports 3.3's inclusion of the user's current activity as a factor, and supports leaving the weighting unspecified: the function is situational, and a specification that fixed it would be wrong in most situations.
 
-**Fischer, Greenhalgh and Benford (2010).** In a small diary study, the content of a mobile notification mattered more to how people received it than its timing did. Treated here as directional rather than settled, given the sample size. Its relevance is that it cuts against the assumption that timing optimisation is the whole problem, which is the assumption Rule 3 is arguing with.
+**Fischer et al. (2010).** In a small diary study, the content of a mobile notification mattered more to how people received it than its timing did. Treated here as directional rather than settled, given the sample size. Its relevance is that it cuts against the assumption that timing optimisation is the whole problem, which is the assumption Rule 3 is arguing with.
 
 **Mehrotra, Pejovic, Vermeulen, Hendley and Musolesi, and the attentiveness line of work.** Receptivity to notifications is not a stable trait; it moves with context and state. Again, an argument for a situational SHOULD rather than a fixed formula.
 
@@ -768,6 +768,44 @@ Nothing in Study 1 or Study 2 bears on this question. It is recorded here as the
 ### What the agent says
 
 The Specification governs whether, when and on whose authority an agent speaks, and leaves content out of scope apart from 1.6. Content cannot stay out of the picture entirely. It is likely to be what people write their rules about ("tell me about changes to my plans, never about offers"), and an agent that speaks for a commercial party can satisfy every rule while carrying advertising. 0.8 keeps authorization with the user and 1.2 makes the originating party identifiable, but whether some content should be ineligible for proactive speech even where the user permits it is open, as noted under "Three clauses added to earlier rules". How people express content in their own rules, and where that leaves the boundary between Rule 0 and the content non-goal, is a direction for further research.
+
+---
+
+## References
+
+Preprints are cited as preprints and have not been peer reviewed. DOIs and arXiv identifiers were checked against Crossref and arXiv in December 2026.
+
+- Dubiel, M., Leiva, L. A., Bongard-Blanchy, K., and Sergeeva, A. (2024). "Hey Genie, You Got Me Thinking about My Menu Choices!" Impact of Proactive Feedback on User Perception and Reflection in Decision-making Tasks. *ACM Transactions on Computer-Human Interaction*, 31(5). https://doi.org/10.1145/3685274
+- Dworkin, G. (1988). *The Theory and Practice of Autonomy*. Cambridge University Press.
+- Fischer, J. E., Yee, N., Bellotti, V., Good, N., Benford, S., and Greenhalgh, C. (2010). Effects of content and time of delivery on receptivity to mobile interruptions. *Proceedings of MobileHCI 2010*. https://doi.org/10.1145/1851600.1851620
+- Frankfurt, H. G. (1971). Freedom of the Will and the Concept of a Person. *The Journal of Philosophy*, 68(1), 5-20. https://doi.org/10.2307/2024717
+- Goffman, E. (1981). *Forms of Talk*. University of Pennsylvania Press.
+- Horvitz, E. (1999). Principles of mixed-initiative user interfaces. *Proceedings of CHI 1999*. https://doi.org/10.1145/302979.303030
+- Horvitz, E., Apacible, J., and Subramani, M. (2005). Balancing Awareness and Interruption: Investigation of Notification Deferral Policies. *User Modeling 2005*, Lecture Notes in Computer Science. https://doi.org/10.1007/11527886_59
+- Huang, J., and Cakmak, M. (2015). Supporting mental model accuracy in trigger-action programming. *Proceedings of UbiComp 2015*. https://doi.org/10.1145/2750858.2805830
+- Iqbal, S. T., and Bailey, B. P. (2006). Leveraging characteristics of task structure to predict the cost of interruption. *Proceedings of CHI 2006*. https://doi.org/10.1145/1124772.1124882
+- Iqbal, S. T., and Horvitz, E. (2010). Notifications and awareness: a field study of alert usage and preferences. *Proceedings of CSCW 2010*. https://doi.org/10.1145/1718918.1718926
+- Laukkonen, R., Krier, S., Bakalar, C., Chandaria, S., Kringelbach, M., Elwood, A., Ford, D., Rosas, F., Bohacek, M., Franklin, M., Tomašev, N., Chan, S., Rieser, V., Patel, R., Levin, M., and Rao, A. (2026). Positive Alignment: Artificial Intelligence for Human Flourishing. arXiv:2605.10310v3 (preprint). https://arxiv.org/abs/2605.10310v3
+- Mark, G., Gudith, D., and Klocke, U. (2008). The cost of interrupted work: more speed and stress. *Proceedings of CHI 2008*, 107-110. https://doi.org/10.1145/1357054.1357072
+- Mathur, L., and Manocha, D. (2026). MultiPartyTurnBench: Benchmarking Floor Control in Multi-Party Spoken Dialogue. arXiv:2610.20172 (preprint). https://arxiv.org/abs/2610.20172
+- McFarlane, D. C. (2002). Comparison of Four Primary Methods for Coordinating the Interruption of People in Human-Computer Interaction. *Human-Computer Interaction*, 17(1), 63-139. https://doi.org/10.1207/s15327051hci1701_2
+- Mehrotra, A., Hendley, R., and Musolesi, M. (2016). PrefMiner: mining user's preferences for intelligent mobile notification management. *Proceedings of UbiComp 2016*. https://doi.org/10.1145/2971648.2971747
+- Mehrotra, A., Musolesi, M., Hendley, R., and Pejovic, V. (2015). Designing content-driven intelligent notification mechanisms for mobile applications. *Proceedings of UbiComp 2015*. https://doi.org/10.1145/2750858.2807544
+- Mehrotra, A., Pejovic, V., Vermeulen, J., Hendley, R., and Musolesi, M. (2016). My Phone and Me: Understanding People's Receptivity to Mobile Notifications. *Proceedings of CHI 2016*.
+- Oh, J., Do, S., Lee, Y.-J., Whang, S. E., and Kang, D. (2026a). Foundations of Proactive Agents: Principles, Technical Layers, and Proactivity-Gym. arXiv:2609.37267 (preprint). https://arxiv.org/abs/2609.37267
+- Oh, S., et al. (2026b). Jarvis: A Proactive Speech Agent for Multi-Party Conversations. arXiv:2610.07506 (preprint). https://arxiv.org/abs/2610.07506
+- Pielot, M., and Rello, L. (2017). Productive, anxious, lonely: 24 hours without push notifications. *Proceedings of MobileHCI 2017*. https://doi.org/10.1145/3098279.3098526
+- Ryan, R. M., and Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist*, 55(1), 68-78. https://doi.org/10.1037/0003-066X.55.1.68
+- Sacks, H., Schegloff, E. A., and Jefferson, G. (1974). A simplest systematics for the organization of turn-taking for conversation. *Language*, 50(4), 696-735. https://doi.org/10.2307/412243
+- Schegloff, E. A. (1968). Sequencing in Conversational Openings. *American Anthropologist*, 70(6), 1075-1095. https://doi.org/10.1525/aa.1968.70.6.02a00030
+- Stanford Encyclopedia of Philosophy. Personal Autonomy. https://plato.stanford.edu/entries/personal-autonomy/
+- Tarvirdians, Hung, and Oertel (2026). Why This and Not That? A Collaborative Reflection Approach for Understanding Thought Coverage in Decision Making Support Dialog. *Findings of EMNLP 2026*. arXiv:2608.17054. https://arxiv.org/abs/2608.17054
+- Ur, B., McManus, E., Pak Yong Ho, M., and Littman, M. L. (2014). Practical trigger-action programming in the smart home. *Proceedings of CHI 2014*. https://doi.org/10.1145/2556288.2557420
+- VanderWeele, T. J., Johnson, B. R., Bialowolski, P. T., et al. (2025). The Global Flourishing Study: Study profile and initial results on flourishing. *Nature Mental Health*, 3(6), 636-653. https://doi.org/10.1038/s44220-025-00423-5
+- Wang et al. (2026). When Should AI Chime In? Benchmarking Timely Contribution of Proactive Agents in Multi-Party Chat. arXiv:2610.25896 (preprint). https://arxiv.org/abs/2610.25896
+- Yang (2026). Proactive AI: From Turns to Replannable Dialogue Timelines. arXiv:2610.05159 (preprint). https://arxiv.org/abs/2610.05159
+- Zhang et al. (2026a). From Intelligence to Autonomy: Foundations and Construction of Autonomous Agents for Future Intelligent Systems. arXiv:2610.33445 (preprint). https://arxiv.org/abs/2610.33445
+- Zhang, Rezaeian, Ballesteros, Sun, Geyer, Chilton, Yu, Benajiba, and Roth (2026b). Ask Less, Ask Better: Allocating User Attention in Proactive LLM Agents with Interruption Budgets. arXiv:2610.24411 (preprint). https://arxiv.org/abs/2610.24411
 
 ---
 
