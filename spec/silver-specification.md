@@ -52,17 +52,6 @@ Cite as: Kolosova, S. (2026). *Silver: A Behavioural Conformance Specification f
 
 ---
 
-## Document history
-
-| Version | Date | Changes |
-| --- | --- | --- |
-| 0.1.0 | 5 November 2026 | First complete draft. |
-| 0.8 | December 2026 | First public release. No normative requirement changed. Appendix A (non-normative) corrected: 3.6 is not claimed under Profile P1 and 5.4 is conditional; the P1 adapters are described for a single-button device. Editorial changes only elsewhere. |
-
-Version numbers 0.2 to 0.7 were not used.
-
----
-
 *Normative document. See Status of This Document above. Reasoning, evidence and alternatives live in the companion [Rationale](../rationale/silver-rationale.md). This document is canonical; where the two disagree, this one is correct.*
 
 ## Normative language
